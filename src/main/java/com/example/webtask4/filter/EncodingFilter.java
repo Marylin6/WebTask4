@@ -1,4 +1,4 @@
-package com.example.webtask4.util;
+package com.example.webtask4.filter;
 
 import jakarta.servlet.*;
 import jakarta.servlet.annotation.WebFilter;
