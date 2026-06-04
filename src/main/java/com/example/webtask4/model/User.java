@@ -1,24 +1,43 @@
 package com.example.webtask4.model;
 
 public class User {
+
     private int id;
     private String login;
-    private String password;
+    private String passwordHash;
 
-    public User() {}
-
-    public User(int id, String login, String password) {
-        this.id = id;
-        this.login = login;
-        this.password = password;
+    public User() {
     }
 
-    public int getId() { return id; }
-    public void setId(int id) { this.id = id; }
+    public User(int id,
+                String login,
+                String passwordHash) {
+        this.id = id;
+        this.login = login;
+        this.passwordHash = passwordHash;
+    }
 
-    public String getLogin() { return login; }
-    public void setLogin(String login) { this.login = login; }
+    public int getId() {
+        return id;
+    }
 
-    public String getPassword() { return password; }
-    public void setPassword(String password) { this.password = password; }
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public String getLogin() {
+        return login;
+    }
+
+    public void setLogin(String login) {
+        this.login = login;
+    }
+
+    public String getPasswordHash() {
+        return passwordHash;
+    }
+
+    public void setPasswordHash(String passwordHash) {
+        this.passwordHash = passwordHash;
+    }
 }
