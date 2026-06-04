@@ -5,6 +5,7 @@ import com.example.webtask4.model.Order;
 import java.util.List;
 
 public interface OrderDao {
-    void save(Order order);
     List<Order> findByUserId(int userId);
+    void save(Order order);
+    void delete(int orderId);
 }

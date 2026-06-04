@@ -2,7 +2,9 @@ package com.example.webtask4.dao;
 
 import com.example.webtask4.model.User;
 
+import java.util.Optional;
+
 public interface UserDao {
-    User findByLogin(String login);
+    Optional<User> findByLogin(String login);
     void save(User user);
 }
