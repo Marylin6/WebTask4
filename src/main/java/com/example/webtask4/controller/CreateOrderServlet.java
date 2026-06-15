@@ -12,7 +12,7 @@ import java.io.IOException;
 @WebServlet("/order/add")
 public class CreateOrderServlet extends HttpServlet {
 
-    private static final String ORDERS_URL = "orders";
+    private static final String ORDERS_URL = "/orders";
     private final OrderService orderService = new OrderService();
 
     @Override
@@ -35,6 +35,6 @@ public class CreateOrderServlet extends HttpServlet {
                 productName
         );
 
-        resp.sendRedirect(ORDERS_URL);
+        resp.sendRedirect(req.getContextPath() + ORDERS_URL);
     }
 }

@@ -25,9 +25,14 @@ public class UserService {
         return Optional.empty();
     }
 
-    public void register(String login, String password) {
+    public boolean register(String login, String password) {
 
+        Optional<User> user = userDao.findByLogin(login);
+        if (user.isPresent()) {
+            return false;
+        }
         String hash = PasswordUtil.hash(password);
         userDao.save(new User(0, login, hash));
+        return true;
     }
 }

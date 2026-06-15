@@ -10,6 +10,8 @@ import java.io.IOException;
 @WebServlet("/order/delete")
 public class CancelOrderServlet extends HttpServlet {
 
+    private static final String ORDERS_URL = "/orders";
+
     private final OrderService orderService =
             new OrderService();
 
@@ -27,6 +29,6 @@ public class CancelOrderServlet extends HttpServlet {
 
         orderService.delete(orderId);
 
-        resp.sendRedirect("orders");
+        resp.sendRedirect(req.getContextPath() + ORDERS_URL);
     }
 }
