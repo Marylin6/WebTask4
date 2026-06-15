@@ -9,6 +9,8 @@
 <html>
 <head>
     <title>Title</title>
+    <link rel="stylesheet"
+          href="${pageContext.request.contextPath}/style.css">
 </head>
 <body>
 <h1>Welcome</h1>

@@ -5,12 +5,44 @@
   Time: 14:18
   To change this template use File | Settings | File Templates.
 --%>
-<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<%@ page contentType="text/html;charset=UTF-8" %>
 
-<form method="post" action="jsp">
-    Login: <input name="login"/>
-    Password: <input name="password" type="password"/>
-    <button type="submit">Login</button>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+
+<h2>Login</h2>
+
+<form method="post"
+      action="login">
+
+    Login:
+    <input type="text"
+           name="login"
+           required>
+
+    <br><br>
+
+    Password:
+    <input type="password"
+           name="password"
+           required>
+
+    <br><br>
+
+    <button type="submit">
+        Sign in
+    </button>
+
 </form>
 
-<a href="register">Register</a>
+<br>
+
+<a href="register">
+    Registration
+</a>
+
+</body>
+</html>
